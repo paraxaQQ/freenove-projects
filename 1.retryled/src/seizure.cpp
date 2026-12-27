@@ -7,6 +7,7 @@
 void setup() {
   pinMode(LED_PIN, OUTPUT);
   randomSeed(micros());
+  Serial.begin(115200);
 }
 
 void loop() {
@@ -22,5 +23,6 @@ void loop() {
         digitalWrite(LED_PIN, LOW);
         delay(500);
     }
-   
+    Serial.print("value:");
+    Serial.println(setrandom);
 }
