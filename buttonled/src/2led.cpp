@@ -16,9 +16,9 @@ void setup() {
 void loop() {
  if (digitalRead(PIN_BUTTON) == HIGH) {
     digitalWrite(PIN_LED, HIGH);
-    digitalWrite(PIN_LED2, HIGH);
+    digitalWrite(PIN_LED2, LOW);
   } else {
     digitalWrite(PIN_LED, LOW);
-    digitalWrite(PIN_LED2, LOW);
+    digitalWrite(PIN_LED2, HIGH);
   }
 }
